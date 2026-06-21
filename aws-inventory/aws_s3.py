@@ -17,3 +17,13 @@ def s3_bucket_details():
     except Exception as e:
         print(f"error fetching s3 buckets, {e}")
         return []
+    
+
+# A script that:
+
+# Connects to AWS using boto3
+# Lists EC2 instances (name, state, type, region)
+# Lists S3 buckets (name, creation date)
+# Lists RDS instances (name, engine, status)
+# Saves the inventory to a .csv or .json report file
+# Supports a --region command-line argument using argparse
